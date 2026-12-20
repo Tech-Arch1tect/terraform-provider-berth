@@ -5,7 +5,7 @@ go 1.25.1
 require (
 	github.com/hashicorp/terraform-plugin-framework v1.16.1
 	github.com/hashicorp/terraform-plugin-go v0.29.0
-	github.com/tech-arch1tect/berth-go-api-client v0.5.17
+	github.com/tech-arch1tect/berth-go-api-client v0.5.19
 )
 
 require (
